@@ -84,6 +84,7 @@ Welcome to the Prep_Amazon_VO wiki!
 
 
 36.Valid Sudoku
+
 37.Sudoku Solver 
 117.Populating Next Right Pointers in Each Node II 
 79.Word Search 
